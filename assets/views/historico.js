@@ -1,8 +1,8 @@
 // Histórico de custos por produto: entradas (NF) com custo, por loja.
 // Fonte: preco_analises (mesma base da Análise de Preço de Venda),
 // com EAN/unidade/situação vindos de produtos.
-import { sb, listar } from '../api.js?v=20261212a';
-import * as ui from '../ui.js?v=20261212a';
+import { sb, listar } from '../api.js?v=20261220a';
+import * as ui from '../ui.js?v=20261220a';
 
 const TAMANHO = 100;
 const limparTermo = (t) => String(t || '').replace(/[%,()]/g, ' ').trim();
